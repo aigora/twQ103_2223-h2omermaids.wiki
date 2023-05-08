@@ -22,10 +22,17 @@ Como usuario de este programa puedes realizar diferentes acciones:
 # MODO DE USO
 1. Al iniciar el programa le aparecerá una ventana con una gota de agua y los nombres de las integrantes del grupo. A continuación, observamos 3 opciones: Registrarse, Iniciar sesión o Salir.
 
-2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio, se imprime un panel con las diferentes opciones que puedes hacer en el programa. En este caso son: Agregar datos, consultar datos, analizar datos o salir.
+2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio, se imprime un panel con las diferentes opciones que puedes hacer en el programa. En este caso son: Agregar datos, consultar datos, analizar datos o salir.    
+![menu1](https://user-images.githubusercontent.com/130643668/236881699-dad74ae4-17d6-4365-a708-5bdc773307ea.png)
 
-3. Al elegir "agregar datos" 
+3. Al elegir "agregar datos" ...
 
+4. Al elegir "Consultar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones:      
+![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png)
+
+5. Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:      
+
+![image (2)](https://user-images.githubusercontent.com/130643668/236883001-5e079742-d023-4ebe-ab62-10124498f0cf.png)
 
 
 
