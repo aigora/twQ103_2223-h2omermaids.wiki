@@ -22,6 +22,10 @@ Como usuario de este programa puedes realizar diferentes acciones:
 # MODO DE USO
 1. Al iniciar el programa le aparecerá una ventana con una gota de agua y los nombres de las integrantes del grupo. A continuación, observamos 3 opciones: Registrarse, Iniciar sesión o Salir.
 
+2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio, se imprime un panel con las diferentes opciones que puedes hacer en el programa. En este caso son: Agregar datos, consultar datos, analizar datos o salir.
+
+3. Al elegir "agregar datos" 
+
 
 
 
