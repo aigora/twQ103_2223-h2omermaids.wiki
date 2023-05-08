@@ -14,9 +14,9 @@ Como usuario de este programa puedes realizar diferentes acciones:
    
 * Salir del programa.
 
-## DIAGRAMA DE FLUJO
+# DIAGRAMA DE FLUJO
 
-### MODO DE USO
+# MODO DE USO
 1. Al iniciar el programa le aparecerá una ventana con una gota de agua y los nombres de las integrantes del grupo. A continuación, observamos 3 opciones: Registrarse, Iniciar sesión o Salir.
 
 
