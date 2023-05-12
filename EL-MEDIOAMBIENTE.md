@@ -25,7 +25,8 @@ Como usuario de este programa puedes realizar diferentes acciones:
 2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio, se imprime un panel con las diferentes opciones que puedes hacer en el programa. En este caso son: Agregar datos, consultar datos, analizar datos o salir.    
 ![menu1](https://user-images.githubusercontent.com/130643668/236881699-dad74ae4-17d6-4365-a708-5bdc773307ea.png)
 
-3. Al elegir "agregar datos" ...
+3. Al elegir "Agregar datos puedes añadir estos a un fichero nuevo que se creará automáticamente al elegir esta segunda opción así podrás crear el barrio que desees o puedes añadir estos a un fichero ya existente como son los de los barrios de Lavapiés, Alcalá, Buadilla, Getafe y Mirasierra.
+![](C:\Users\andre\OneDrive\Imágenes\Capturas de pantalla\Captura de pantalla 2023-05-12 235120.png)
 
 4. Al elegir "Consultar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones:      
 ![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png)
