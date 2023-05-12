@@ -8,10 +8,11 @@ En él, se pueden consultar propiedades importantes del agua, la cual es un elem
 
 # FUNCIONES DEL PROGRAMA   
 Como usuario de este programa puedes realizar diferentes acciones:
-* Registrarse como usuario.
+* Registrarse como usuario, creándose un fichero de registro y almacenando la información para posteriormente poder entrar al programa solo iniciando sesión con tu DNI y contraseña.
   
-* Iniciar sesión: tras iniciar la sesión, tienes diferentes opciones:  
-         1. Añadir datos: los cuales puedes añadir a un fichero ya existente o crear un nuevo fichero.   
+* Iniciar sesión, si el DNI y contraseña coinciden con los introducidos en el registro el programa comenzará, sino ahí acabará este.
+Tras iniciar la sesión, tienes diferentes opciones:  
+         1. Añadir datos: los cuales pueden ser añadidos a un fichero ya existente o crear un nuevo fichero con otro barrio.   
          2. Consultar datos: puedes consultar datos de un fichero entero o datos específicos (ej: solo el porcentaje en sal de un barrio).   
          3. Analizar datos: puedes analizar la media, moda, mediana, varianza, máximo y mínimo de cada dato y de cada barrio.
    
@@ -22,12 +23,12 @@ Como usuario de este programa puedes realizar diferentes acciones:
 # MODO DE USO
 1. Al iniciar el programa le aparecerá una ventana con una gota de agua y los nombres de las integrantes del grupo. A continuación, observamos 3 opciones: Registrarse, Iniciar sesión o Salir.
 
-2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio, se imprime un panel con las diferentes opciones que puedes hacer en el programa. En este caso son: Agregar datos, consultar datos, analizar datos o salir.    
+2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio. Tras esto se imprime un panel con las diferentes opciones que puede hacer el programa. En este caso son: Agregar datos, Consultar datos, Analizar datos o Salir del programa.    
 ![menu1](https://user-images.githubusercontent.com/130643668/236881699-dad74ae4-17d6-4365-a708-5bdc773307ea.png)
 
-3. Al elegir "Agregar datos puedes añadir estos a un fichero nuevo que se creará automáticamente al elegir esta segunda opción así podrás crear el barrio que desees o puedes añadir estos a un fichero ya existente como son los de los barrios de Lavapiés, Alcalá, Buadilla, Getafe y Mirasierra.
+3. Al elegir "Agregar datos" puedes añadir estos a un fichero nuevo que se creará automáticamente al elegir esta opción y así podrás crear el barrio que desees, o puedes añadir estos a un fichero ya existente como son los de los barrios de Lavapiés, Alcalá, Buadilla, Getafe y Mirasierra.
 
-4. Al elegir "Consultar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones:      
+4. Al elegir "Consultar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones para saber que quieres consultar:      
 ![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png)
 
 5. Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:      
