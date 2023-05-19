@@ -73,14 +73,13 @@ De los ficheros ya creados, se han añadido los parámetros de temperatura, porc
        	int i; //
  Y por ejemplo, para imprimir solo la potabilidad:      
       
-//case 2:
     		    	
     		    printf("Fuentes\t\t pH\n");
     		   for(i=0;i<dimen;i++){
     		   	printf(" %s\t %.2f\n",x[i].fuentes,x[i].pH);
-			   }//
-    
- Además, puede consultarse la potabilidad de estas fuentes haciendo la media del pH, y si este no esta entre 6.5 y 9.5, esa fuente sería no potable.   
+			   }     
+
+Además, puede consultarse la potabilidad de estas fuentes haciendo la media del pH, y si este no esta entre 6.5 y 9.5, esa fuente sería no potable.   
     
 **5.** Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:       
    
