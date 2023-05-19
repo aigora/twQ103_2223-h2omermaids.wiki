@@ -34,8 +34,8 @@ Tras iniciar la sesión, tiene diferentes opciones:
 ![menu1](https://user-images.githubusercontent.com/130643668/236881699-dad74ae4-17d6-4365-a708-5bdc773307ea.png)
     
 **3.** Al elegir "Agregar datos" puede añadir estos a un fichero nuevo que se creará automáticamente al elegir esta opción y así podrá crear el barrio que desees, o puede añadir estos a un fichero ya existente como el de   Lavapiés.Además, hemos creado otros 4 ficheros con los barrios de: Getafe, Alcalá, Boadilla y Mirasierra. 
-Estos ficheros 
-        
+Estos ficheros ha sido creados en .txt el cual es un archivo de texto sin formato que no requiere de ningún programa especial para su creación y apertura. 
+      
 ![WhatsApp Image 2023-05-19 at 18 12 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/f1b22155-71f2-478e-ad49-59de026cf76a)
         
 De los ficheros ya creados, se han añadido los parámetros de temperatura, porcentaje de sal en masa y precipitaciones.
@@ -55,6 +55,9 @@ Valor máximo: El valor más alto entre todos los valores.
 Valor mínimo: El valor más bajo entre todos los valores.    
         
 ![image (2)](https://user-images.githubusercontent.com/130643668/236883001-5e079742-d023-4ebe-ab62-10124498f0cf.png)
+
+ Para analizar los datos el programa debe convertir el fichero en un vector de estructura, para ello se ha usado el siguiente código:   
+
 
     
 
