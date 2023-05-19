@@ -126,5 +126,13 @@ Valor mínimo: El valor más bajo entre todos los valores.
 
 Esto lo que hace es ignorar la primera linea, en la cual solo hay sentencias de caracteres de los nombres de los parámetros, para que al analizar los datos empiece directamente desde la primera fuente, y así ir analizando cada columna.   
 
+Y aquí acaba el programa, después de haber consultado las opciones del menú. Esperamos que después de ello haya podido aprender sobre las propiedades del agua y cómo afectan a cada fuente de Madrid. Además, se ha podido comprobar las diferencias de estas propiedades según la zona de Madrid:
+-Norte: Mirasierra.   
+-Oeste: Boadilla.  
+-Sur: Getafe.   
+-Este: Alcala.   
+-Centro: Lavapies.   
+
+
 
 
