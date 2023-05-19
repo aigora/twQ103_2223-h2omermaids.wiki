@@ -43,6 +43,7 @@ De los ficheros ya creados, se han añadido los parámetros de temperatura, porc
        
 ![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png)    
     
+
  Además, puede consultarse la potabilidad de estas fuentes haciendo la media del pH, y si este no esta entre 6.5 y 9.5, esa fuente sería no potable.   
     
 **5.** Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:       
@@ -56,8 +57,8 @@ Valor mínimo: El valor más bajo entre todos los valores.
         
 ![image (2)](https://user-images.githubusercontent.com/130643668/236883001-5e079742-d023-4ebe-ab62-10124498f0cf.png)
 
- Para analizar los datos el programa debe convertir el fichero en un vector de estructura, para ello se ha usado el siguiente código:   
-
+ Para analizar los datos el programa debe convertir el fichero en un vector de estructura, para ello se ha usado el siguiente código, el cual es el mismo que se utiliza para imprimir únicamente un parámetro anteriormente:     
+   
          //datos d[25]; 
      	char nada[100];
     	int z;
@@ -77,6 +78,6 @@ Valor mínimo: El valor más bajo entre todos los valores.
 		     dim ++;
 		}    //
 
-Esto lo que hace es ignorar la primera linea, en la cual solo hay sentencias de caracteres de los nombres de los parámetros, para que al analizar los datos empiece directamente desde la primera fuente, y así ir analizando cada columna.    
+Esto lo que hace es ignorar la primera linea, en la cual solo hay sentencias de caracteres de los nombres de los parámetros, para que al analizar los datos empiece directamente desde la primera fuente, y así ir analizando cada columna.
 
 
