@@ -24,7 +24,9 @@ Tras iniciar la sesión, tienes diferentes opciones:
      
 # MODO DE USO
 1. Al iniciar el programa le aparecerá una ventana con una gota de agua y los nombres de las integrantes del grupo. A continuación, observamos 3 opciones: Registrarse, Iniciar sesión o Salir.
-
+    
+![Captura de pantalla 2023-05-19 a las 18 22 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/0e982c87-dc5a-40fe-8f59-a699b07cc9b6)
+    
 2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio. Tras esto se imprime un panel con las diferentes opciones que puede hacer el programa. En este caso son: Agregar datos, Consultar datos, Analizar datos o Salir del programa.   
 ![WhatsApp Image 2023-05-19 at 18 13 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/a5ecb9db-4df1-42f0-97ad-b869429806ab)
         
