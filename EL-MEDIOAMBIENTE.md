@@ -38,12 +38,43 @@ Estos ficheros ha sido creados en .txt el cual es un archivo de texto sin format
       
 ![WhatsApp Image 2023-05-19 at 18 12 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/f1b22155-71f2-478e-ad49-59de026cf76a)
         
-De los ficheros ya creados, se han añadido los parámetros de temperatura, porcentaje de sal en masa y precipitaciones.
+De los ficheros ya creados, se han añadido los parámetros de temperatura, porcentaje de sal en masa y precipitaciones.    
+      
 **4.** Al elegir "Consultar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones para saber que quieres consultar:         
        
-![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png)    
-    
+![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png) 
+   
+   
+//do{
+    			printf("Introduzca el barrio a consultar (acabado en .txt). \n");
+    			scanf("%s", nombre_fichero);
+				fentrada = fopen(nombre_fichero, "r");
+				if(fentrada==NULL){
+					printf("Este barrio no esta registrado.\n");
+				}
+			}while(fentrada==NULL);
+     	
+     		datos x[25]; 
+     		char na[100];
+    		int r;
+    		int dimen=0;
+			i=0;
+		
+     		for(r=0; r<8; r++){
+		    fscanf(fentrada, "%s, \t", na);	
+		}
+		while(fscanf(fentrada, " %s %f %f %f %f %f %f %f", x[i].fuentes, &x[i].pH, &x[i].conductividad, &x[i].turbidez, 
+		&x[i].coliformes, &x[i].temperatura, &x[i].precipitaciones, &x[i].tanto_en_sal) != EOF ) {
+		     i++;
+		}
+		dimen = i;
+    	fclose(fentrada);
+       	(fsalida);
+       	int i; //
+ Y por ejemplo, para imprimir solo la potabilidad:    
 
+
+    
  Además, puede consultarse la potabilidad de estas fuentes haciendo la media del pH, y si este no esta entre 6.5 y 9.5, esa fuente sería no potable.   
     
 **5.** Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:       
