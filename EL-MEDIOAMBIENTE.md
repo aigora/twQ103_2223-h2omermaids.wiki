@@ -71,9 +71,14 @@ De los ficheros ya creados, se han añadido los parámetros de temperatura, porc
     	fclose(fentrada);
        	(fsalida);
        	int i; //
- Y por ejemplo, para imprimir solo la potabilidad:    
-
-
+ Y por ejemplo, para imprimir solo la potabilidad:      
+      
+//case 2:
+    		    	
+    		    printf("Fuentes\t\t pH\n");
+    		   for(i=0;i<dimen;i++){
+    		   	printf(" %s\t %.2f\n",x[i].fuentes,x[i].pH);
+			   }//
     
  Además, puede consultarse la potabilidad de estas fuentes haciendo la media del pH, y si este no esta entre 6.5 y 9.5, esa fuente sería no potable.   
     
