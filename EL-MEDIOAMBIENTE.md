@@ -15,33 +15,37 @@ Tras iniciar la sesión, tiene diferentes opciones:
          1. Añadir datos: los cuales pueden ser añadidos a un fichero ya existente o crear un nuevo fichero con otro barrio.   
          2. Consultar datos: puede consultar datos de un fichero entero o datos específicos (ej: solo el porcentaje en sal de un barrio).   
          3. Analizar datos: puede analizar la media, moda, mediana, varianza, máximo y mínimo de cada dato y de cada barrio.
-   
+    
 * Salir del programa.
 
 # DIAGRAMA DE FLUJO
-     
+        
 ![Note 3 May 2023](https://user-images.githubusercontent.com/130643686/236880031-f5961831-4305-44dc-9d12-cf76dddf3c07.jpg)
+      
+# MODO DE USO  
      
-# MODO DE USO
-1. Al iniciar el programa le aparecerá una ventana con una gota de agua y los nombres de las integrantes del grupo. A continuación, se observa 3 opciones: Registrarse, Iniciar sesión o Salir.
-    
+**1.** Al iniciar el programa le aparecerá una ventana con una gota de agua y los nombres de las integrantes del grupo. A continuación, se observa 3 opciones: Registrarse, Iniciar sesión o Salir.
+      
 ![Captura de pantalla 2023-05-19 a las 18 22 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/0e982c87-dc5a-40fe-8f59-a699b07cc9b6)
-    
-2. Tras registrarse, el programa le pide iniciar la sesión e introducir bien sus datos de inicio. Después de esto, se imprime un panel con las diferentes opciones que puede hacer el programa. En este caso son: Agregar datos, Consultar datos, Analizar datos o Salir del programa.   
+      
+**2.** Tras registrarse, el programa le pide iniciar la sesión e introducir bien sus datos de inicio. Después de esto, se imprime un panel con las diferentes opciones que puede hacer el programa. En este caso son: Agregar datos, Consultar datos, Analizar datos o Salir del programa.      
 ![WhatsApp Image 2023-05-19 at 18 13 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/a5ecb9db-4df1-42f0-97ad-b869429806ab)
         
 ![menu1](https://user-images.githubusercontent.com/130643668/236881699-dad74ae4-17d6-4365-a708-5bdc773307ea.png)
     
-3. Al elegir "Agregar datos" puede añadir estos a un fichero nuevo que se creará automáticamente al elegir esta opción y así podrá crear el barrio que desees, o puede añadir estos a un fichero ya existente como el de   Lavapiés.Además, hemos creado otros 4 ficheros con los barrios de: Getafe, Alcalá, Boadilla y Mirasierra. 
-Estos ficheros   
-     
+**3.** Al elegir "Agregar datos" puede añadir estos a un fichero nuevo que se creará automáticamente al elegir esta opción y así podrá crear el barrio que desees, o puede añadir estos a un fichero ya existente como el de   Lavapiés.Además, hemos creado otros 4 ficheros con los barrios de: Getafe, Alcalá, Boadilla y Mirasierra. 
+Estos ficheros 
+        
 ![WhatsApp Image 2023-05-19 at 18 12 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/f1b22155-71f2-478e-ad49-59de026cf76a)
+        
+De los ficheros ya creados, se han añadido los parámetros de temperatura, porcentaje de sal en masa y precipitaciones.
+**4.** Al elegir "Consultar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones para saber que quieres consultar:         
+       
+![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png)    
     
-De los ficheros ya     
-4. Al elegir "Consultar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones para saber que quieres consultar:      
-![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png)
-
-5. Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:     
+ Además, puede consultarse la potabilidad de estas fuentes haciendo la media del pH, y si este no esta entre 6.5 y 9.5, esa fuente sería no potable.   
+    
+**5.** Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:       
    
 La media: La suma de todos los valores dividida entre el número de de valores.    
 La moda: El valor que más se repite.  
