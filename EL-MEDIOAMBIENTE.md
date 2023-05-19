@@ -58,8 +58,25 @@ Valor mínimo: El valor más bajo entre todos los valores.
 
  Para analizar los datos el programa debe convertir el fichero en un vector de estructura, para ello se ha usado el siguiente código:   
 
+         //datos d[25]; 
+     	char nada[100];
+    	int z;
+    	int dim=0;
+		i=0;
+		
+     	//Quitar los titulos del fichero
+     	for(z=0; z<8; z++){
+		    fscanf(fentrada, "%s, ", nada);	
+		}
+		
+        //Convertir datos a struct
+		while(fscanf(fentrada, "%s %f %f %f %f %f %f %f", d[i].fuentes, &d[i].pH, &d[i].conductividad, &d[i].turbidez, 
+		&d[i].coliformes, &d[i].temperatura, &d[i].precipitaciones, &d[i].tanto_en_sal) != EOF ) {
+		    
+		     i++;
+		     dim ++;
+		}    //
 
-    
-
+Esto lo que hace es ignorar la primera linea, en la cual solo hay sentencias de caracteres de los nombres de los parámetros, para que al analizar los datos empiece directamente desde la primera fuente, y así ir analizando cada columna.    
 
 
