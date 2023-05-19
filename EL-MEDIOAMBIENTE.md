@@ -1,8 +1,8 @@
 
 **¡BIENVENIDO A LA WIKI DE H20 MERMAIDS!**    
-
+     
 ![Note 8 May 2023 (2)](https://user-images.githubusercontent.com/130643686/236879614-e5113978-191f-4fbf-be13-4d5a87392c94.jpg)
-
+     
 Nuestro proyecto consiste en un programa que sirve para analizar, consultar y añadir fuentes de diferentes barrios de Madrid.   
 En él, se pueden consultar propiedades importantes del agua, la cual es un elemento imprescindible para toda forma de vida y que en la actualidad está siendo contaminada. Estas propiedades, como el  pH, la conductividad o los coliformes, nos ayudan a saber si el agua que bebemos de las fuentes es o no potable.
 
@@ -19,22 +19,36 @@ Tras iniciar la sesión, tienes diferentes opciones:
 * Salir del programa.
 
 # DIAGRAMA DE FLUJO
+     
 ![Note 3 May 2023](https://user-images.githubusercontent.com/130643686/236880031-f5961831-4305-44dc-9d12-cf76dddf3c07.jpg)
+     
 # MODO DE USO
 1. Al iniciar el programa le aparecerá una ventana con una gota de agua y los nombres de las integrantes del grupo. A continuación, observamos 3 opciones: Registrarse, Iniciar sesión o Salir.
 
-2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio. Tras esto se imprime un panel con las diferentes opciones que puede hacer el programa. En este caso son: Agregar datos, Consultar datos, Analizar datos o Salir del programa.    
+2. Tras registrarte, el programa te pide iniciar la sesión e introducir bien tus datos de inicio. Tras esto se imprime un panel con las diferentes opciones que puede hacer el programa. En este caso son: Agregar datos, Consultar datos, Analizar datos o Salir del programa.   
+![WhatsApp Image 2023-05-19 at 18 13 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/a5ecb9db-4df1-42f0-97ad-b869429806ab)
+        
 ![menu1](https://user-images.githubusercontent.com/130643668/236881699-dad74ae4-17d6-4365-a708-5bdc773307ea.png)
-
-3. Al elegir "Agregar datos" puedes añadir estos a un fichero nuevo que se creará automáticamente al elegir esta opción y así podrás crear el barrio que desees, o puedes añadir estos a un fichero ya existente como son los de los barrios de Lavapiés, Alcalá, Boadilla, Getafe y Mirasierra.
-
+    
+3. Al elegir "Agregar datos" puedes añadir estos a un fichero nuevo que se creará automáticamente al elegir esta opción y así podrás crear el barrio que desees, o puedes añadir estos a un fichero ya existente como son los de los barrios de Lavapiés, Alcalá, Boadilla, Getafe y Mirasierra.     
+     
+![WhatsApp Image 2023-05-19 at 18 12 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/f1b22155-71f2-478e-ad49-59de026cf76a)
+         
 4. Al elegir "Consultar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones para saber que quieres consultar:      
 ![image (1)](https://user-images.githubusercontent.com/130643668/236882246-dcc4493b-d536-4d2f-beef-6a34e7d3226d.png)
 
-5. Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:      
-
+5. Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:     
+   
+La media: La suma de todos los valores dividida entre el número de de valores.    
+La moda: El valor que más se repite.  
+La mediana: El valor que se encuentra en el medio exacto de los valores.  
+La varianza: La dispersión de los valores.   
+Valor máximo: El valor más alto entre todos los valores.  
+Valor mínimo: El valor más bajo entre todos los valores.    
+        
 ![image (2)](https://user-images.githubusercontent.com/130643668/236883001-5e079742-d023-4ebe-ab62-10124498f0cf.png)
 
+    
 
 
 
