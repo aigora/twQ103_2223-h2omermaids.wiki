@@ -79,7 +79,18 @@ De los ficheros ya creados, se han añadido los parámetros de temperatura, porc
     		   	printf(" %s\t %.2f\n",x[i].fuentes,x[i].pH);
 			   }     
 
-Además, puede consultarse la potabilidad de estas fuentes haciendo la media del pH, y si este no esta entre 6.5 y 9.5, esa fuente sería no potable.   
+Además, puede consultarse la potabilidad de estas fuentes haciendo la media del pH, y si este no esta entre 6.5 y 9.5, esa fuente sería no potable.     
+     
+	
+			    printf("Para que el agua sea potable, debemos analizar la media del pH y que este se encuentre entre el 6,5 y 9,5\n");
+			   if(media(x,dimen,1)<6.5|| media(x,dimen, 1)>9.5){
+			    printf("Tras analizar este barrio podemos observar que el agua de este barrio no es potable, ya que la media es %f", media(x, dimen, 1));
+				}
+				else{
+				 printf("Tras analizar este barrio podemos observar que el agua de este barrio es potable, ya que la media es %f", media(x,dimen, 1));
+				}
+			    break;
+      
     
 **5.** Al elegir "Analizar datos" al usuario se le pregunta sobre que barrio quiere información. En el caso de no estar registrado el barrio recibe un mensaje "Este barrio no esta registrado", y te vuelve a pedir un barrio. Una vez elegido el barrio tienes un menú de opciones estadísticas:       
    
@@ -113,6 +124,7 @@ Valor mínimo: El valor más bajo entre todos los valores.
 		     dim ++;
 		}    //
 
-Esto lo que hace es ignorar la primera linea, en la cual solo hay sentencias de caracteres de los nombres de los parámetros, para que al analizar los datos empiece directamente desde la primera fuente, y así ir analizando cada columna.
+Esto lo que hace es ignorar la primera linea, en la cual solo hay sentencias de caracteres de los nombres de los parámetros, para que al analizar los datos empiece directamente desde la primera fuente, y así ir analizando cada columna.   
+
 
 
