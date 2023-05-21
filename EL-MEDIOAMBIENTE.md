@@ -31,7 +31,6 @@ Tras iniciar la sesión, tiene diferentes opciones:
 **2.** Tras registrarse, el programa le pide iniciar la sesión e introducir bien sus datos de inicio. Después de esto, se imprime un panel con las diferentes opciones que puede hacer el programa. En este caso son: Agregar datos, Consultar datos, Analizar datos o Salir del programa.      
 ![WhatsApp Image 2023-05-19 at 18 13 03](https://github.com/aigora/twQ103_2223-h2omermaids/assets/130643294/a5ecb9db-4df1-42f0-97ad-b869429806ab)
         
-![menu1](https://user-images.githubusercontent.com/130643668/236881699-dad74ae4-17d6-4365-a708-5bdc773307ea.png)
     
 **3.** Al elegir "Agregar datos" puede añadir estos a un fichero nuevo que se creará automáticamente al elegir esta opción y así podrá crear el barrio que desees, o puede añadir estos a un fichero ya existente como el de   Lavapiés.Además, hemos creado otros 4 ficheros con los barrios de: Getafe, Alcalá, Boadilla y Mirasierra. 
 Estos ficheros ha sido creados en .txt el cual es un archivo de texto sin formato que no requiere de ningún programa especial para su creación y apertura. 
